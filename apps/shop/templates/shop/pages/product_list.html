@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СostumeShop | Все товары</title>
+</head>
+
+<body>
+    <h1>Все товары</h1>
+    {% if products %}
+        {% for product in products %}
+        <div class="product-container" style="background-color: crimson; color: white; border: 1px solid black; margin-bottom: 10px; padding: 15px;">
+          <h2>Название товара: {{ product.title }}</h2>
+          <p>Описание товара: {{ product.text }}</p>
+        </div>
+      {% endfor %}
+    {% else %}
+      <p>Товаров ещё нет. Загляните позже!</p>
+    {% endif %}
+  </body>
+</html>
+
+</body>
